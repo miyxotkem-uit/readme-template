@@ -73,7 +73,7 @@ flowchart LR
 
 {{ARCHITECTURE — 2–3 sentences: the style (layered, client–server, MVVM, microservices…), how data flows, where the main code lives.}}
 
-<details>
+<details open>
 <summary><b>Tech stack</b></summary>
 <br />
 
@@ -83,7 +83,7 @@ flowchart LR
 
 </details>
 
-<details>
+<details open>
 <summary><b>Project structure</b></summary>
 <br />
 
