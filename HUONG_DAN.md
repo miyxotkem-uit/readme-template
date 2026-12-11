@@ -109,3 +109,24 @@ python tools/check_readme.py
 Script báo lỗi khi còn `{{PLACEHOLDER}}` chưa điền, link `#...` không khớp tiêu đề nào, hoặc đường dẫn/ảnh trỏ tới file không tồn tại. In `README.md: OK` là đạt.
 
 Sau khi push, mở trang repo trên GitHub, bấm thử các link điều hướng và xem sơ đồ mermaid đã hiện chưa.
+
+## Bước 4 — Mô tả và topics của repo
+
+Bấm bánh răng ⚙ cạnh mục **About** trên trang repo.
+
+**Description** — tiếng Anh, không emoji, theo mẫu:
+
+```text
+<Tên app> — <app làm gì> (<2–3 công nghệ chính>). UIT <MÃ MÔN> <Tên môn tiếng Anh> project.
+```
+
+Ví dụ: `Knock — homestay booking system with zero overbooking (React, Vite, Supabase). UIT SE100 Object-Oriented Software Development Methods project.`
+
+**Topics** — đúng 10 tag, viết thường, nối bằng gạch ngang:
+
+| Số tag | Nhóm | Ví dụ |
+| :-- | :-- | :-- |
+| 3 | Chung, repo nào cũng có | `uit` `university-project` `uit-se100` (mã môn) |
+| 1 | Ngôn ngữ chính | `csharp` / `java` / `javascript` |
+| 4 | Framework, CSDL, dịch vụ | `react` `supabase` `postgresql` `netlify` |
+| 2 | Lĩnh vực của app | `booking-system` `homestay` |
