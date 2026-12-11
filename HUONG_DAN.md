@@ -83,6 +83,7 @@ Muốn xem banner: mở `assets/banner.svg` bằng trình duyệt.
 
 - Tìm và thay mọi `{{...}}`. Phần chữ sau dấu `—` trong placeholder là gợi ý viết, thay luôn cả nó.
 - Không dùng phần nào thì **xoá cả khối**, và xoá link tương ứng ở hàng điều hướng đầu trang.
+- Bảng Overview: **tên môn ghi tiếng Anh, tiếng Việt trong ngoặc**, ví dụ `Visual Programming (Lập trình trực quan)`. **Giảng viên ghi học vị tiếng Anh**: TS → `Dr.`, ThS → `M.Sc.`, PGS.TS → `Assoc. Prof.`, GS.TS → `Prof.` — ví dụ `Dr. Nguyễn Thị Xuân Hương`.
 - Thêm thành viên: nhân bản dòng `<td>` trong bảng Team; ảnh đại diện tự lấy từ `github.com/<user>.png`.
 - Có ảnh chụp màn hình thì để trong `assets/` và chèn ngay dưới Overview:
   ```html

@@ -24,9 +24,9 @@
 
 {{OVERVIEW — 2–3 sentences: what it is, who uses it, what problem it removes. Bold the 2–3 key technologies.}}
 
-| Course | Team | Timeline | Status |
-| :-- | :-- | :-- | :-- |
-| {{COURSE_CODE}} · {{COURSE_NAME}} · UIT, VNU-HCM | {{TEAM_SIZE}} members | {{TIMELINE}} | {{STATUS}} |
+| Course | Lecturer | Team | Timeline | Status |
+| :-- | :-- | :-- | :-- | :-- |
+| {{COURSE_CODE}} · {{COURSE_NAME — English name (Tên tiếng Việt)}} · UIT, VNU-HCM | {{LECTURER — English title + full name, e.g. Dr. Nguyễn Văn A / M.Sc. Trần Thị B}} | {{TEAM_SIZE}} members | {{TIMELINE}} | {{STATUS}} |
 
 ## Highlights
 
@@ -131,4 +131,4 @@ cd {{REPO}}
   </tr>
 </table>
 
-<sub>Built for {{COURSE_CODE}} at the University of Information Technology, VNU-HCM{{LECTURER_CLAUSE — e.g. ", under the guidance of Nguyễn Văn A", or delete}}. Academic project — no open-source license is granted; all rights reserved by the authors.</sub>
+<sub>Built for {{COURSE_CODE}} at the University of Information Technology, VNU-HCM. Academic project — no open-source license is granted; all rights reserved by the authors.</sub>
