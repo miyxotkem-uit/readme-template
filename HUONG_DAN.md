@@ -122,11 +122,9 @@ Bấm bánh răng ⚙ cạnh mục **About** trên trang repo.
 
 Ví dụ: `Knock — homestay booking system with zero overbooking (React, Vite, Supabase). UIT SE100 Object-Oriented Software Development Methods project.`
 
-**Topics** — đúng 10 tag, viết thường, nối bằng gạch ngang:
+**Topics** — viết thường, nối bằng gạch ngang, không giới hạn số lượng; đủ để người khác tìm thấy repo là được:
 
-| Số tag | Nhóm | Ví dụ |
-| :-- | :-- | :-- |
-| 3 | Chung, repo nào cũng có | `uit` `university-project` `uit-se100` (mã môn) |
-| 1 | Ngôn ngữ chính | `csharp` / `java` / `javascript` |
-| 4 | Framework, CSDL, dịch vụ | `react` `supabase` `postgresql` `netlify` |
-| 2 | Lĩnh vực của app | `booking-system` `homestay` |
+- Luôn có `uit` và `university-project`.
+- Ngôn ngữ chính: `csharp`, `java`, `javascript`…
+- Framework, CSDL, dịch vụ và kiến trúc đáng kể: `react`, `supabase`, `kubernetes`, `microservices`…
+- Lĩnh vực của app: `booking-system`, `e-learning`, `video-call`…
