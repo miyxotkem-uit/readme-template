@@ -72,7 +72,8 @@ python tools/make_banner.py --code SE999 --title "Tên dự án" `
 | `nodes` | mạng lưới service | microservices, hệ phân tán, network |
 | `cards` | phiếu có dấu tick | giáo dục, quản lý công việc, form |
 | `chat` | bong bóng chat + sóng | chat, gọi điện, mạng xã hội |
-| `seats` | sơ đồ ghế | đặt vé, rạp phim, đặt chỗ |
+| `seats` | sơ đồ ghế | rạp phim, sự kiện, đặt vé theo chỗ ngồi |
+| `calendar` | lịch có khoảng ngày đã đặt | đặt phòng, khách sạn, lịch hẹn, thuê theo ngày |
 | `none` | không có hình | khi tiêu đề dài |
 
 Màu đã dùng: xanh lá `#34d399` (SE361), xanh dương `#60a5fa` (SE104), tím `#a78bfa` (SE114), đỏ `#f43f5e` (IT008). Mỗi repo nên một màu khác nhau.

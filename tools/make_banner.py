@@ -71,7 +71,24 @@ def motif_code(a):  # generic: editor window with code lines
         s += f'<rect x="{836 + indent * 24}" y="{112 + i * 22}" width="{w}" height="10" rx="5" fill="{c}"/>'
     return s
 
-MOTIFS = {"code": motif_code, "nodes": motif_nodes, "cards": motif_cards, "seats": motif_seats,
+def motif_calendar(a):  # bookings: month grid with non-overlapping stays + house badge
+    s = '<rect x="820" y="58" width="310" height="204" rx="16" fill="#141b26" stroke="#273244"/>'
+    s += '<rect x="844" y="80" width="96" height="12" rx="6" fill="#3a4658"/>'
+    s += "".join(f'<rect x="{839 + c * 40 + 8}" y="108" width="16" height="6" rx="3" fill="#2c3646"/>' for c in range(7))
+    for r in range(4):
+        for c in range(7):
+            s += f'<rect x="{839 + c * 40}" y="{126 + r * 32}" width="32" height="24" rx="6" fill="#1c2431"/>'
+    def stay(r, c0, c1, fill, op):  # one pill from check-in cell to check-out cell
+        x, y = 839 + c0 * 40, 126 + r * 32
+        return (f'<rect x="{x}" y="{y}" width="{(c1 - c0) * 40 + 32}" height="24" rx="12" fill="{fill}" fill-opacity="{op}"/>'
+                f'<circle cx="{x + 12}" cy="{y + 12}" r="4" fill="#0b0f17" fill-opacity="{op}"/>')
+    s += stay(1, 1, 4, a, 1) + stay(1, 5, 6, a, .45) + stay(2, 0, 2, a, .45) + stay(3, 3, 5, a, 1)
+    s += f'<circle cx="1122" cy="66" r="28" fill="{a}"/>'
+    s += '<path d="M1108 68 L1122 55 L1136 68 M1112 66 V80 H1132 V66" fill="none" stroke="#0b0f17" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>'
+    s += '<rect x="1119" y="71" width="6" height="9" rx="1.5" fill="#0b0f17"/>'
+    return s
+
+MOTIFS = {"code": motif_code, "nodes": motif_nodes, "cards": motif_cards, "seats": motif_seats, "calendar": motif_calendar,
           "chat": lambda a: motif_chat(a, "#22d3ee"), "none": lambda a: ""}
 
 
